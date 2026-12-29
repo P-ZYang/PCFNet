@@ -105,7 +105,7 @@ class DT_PCF(nn.Module):
             enhanced_gate = gate_signal * (1 + small_target_score)
 
             T = self.g * T + self.h * Y + self.gate(Y) + self.alfa * enhanced_gate
-            T = self.g * T + self.h * Y
+            # T = self.g * T + self.h * Y
             Y_list.append(Y)
 
 
